@@ -2,8 +2,7 @@
 
 Formula 1 race data: from raw CSVs to a clean MySQL database
 
-BDM Final Project, Group 10, Rutgers Business School
-Abirami Sivakumar and Cylia Yacoub
+Team: Abirami Sivakumar and Cylia Yacoub
 
 Raw Formula 1 CSV files are turned into a clean, fully keyed MySQL database, then explored with SQL queries and a Power BI dashboard. Every step that can be done in SQL (import, cleaning, keys, constraints, queries) is done in SQL.
 
